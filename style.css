@@ -260,8 +260,8 @@ button, input, textarea { font: inherit; }
   .hero h1 { font-size: 43px; letter-spacing: -2px; }
   .hero-title { font-size: 24px; }
   .hero-description { font-size: 14px; }
-  .hero-visual { position: relative; width: 100%; height: 390px; }
-  .hero-visual img { width: 100%; height: 100%; right: 0; object-fit: cover; }
+  .hero-visual { position: relative; width: 100%; height: 390px; background: #edf5ff; }
+  .hero-visual img { width: 100%; height: 100%; right: 0; object-fit: contain; object-position: center bottom; }
   .about-grid { grid-template-columns: 1fr; }
   .about-media { width: min(420px, 100%); margin: 0 auto 18px; }
   .about-copy { text-align: center; }
